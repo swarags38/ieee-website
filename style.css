@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  color: #222;
+  background: #ffffff;
+}
+
+.top-bar {
+  background: #005b94;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-bar nav a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.home {
+  padding: 60px 10%;
+  background: linear-gradient(to right, #e8f3fb, #ffffff);
+}
+
+.home h2 {
+  color: #005b94;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 18px;
+  background: #005b94;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+.section {
+  padding: 50px 10%;
+}
+
+.gray {
+  background: #f4f6f8;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.event-card {
+  background: #ffffff;
+  border-left: 4px solid #005b94;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.member {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+footer {
+  background: #005b94;
+  color: white;
+  text-align: center;
+  padding: 12px;
+}
+
+@media (max-width: 768px) {
+  .top-bar {
+    flex-direction: column;
+  }
+}
